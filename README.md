@@ -1,4 +1,19 @@
-## Hi there 👋
+Janmejay Rawat 👋
+
+BTech IT Student | Indus University
+
+About Me
+- Interested in Software Development and AI.
+- Exploring C, C++, Python and Java.
+- Learning by building projects.
+Technical Skills
+
+C · C++ · Python · Java · HTML · CSS · JavaScript
+
+Projects
+- C Quiz Game
+- Python Streamlit API
+- Agentic AI## Hi there 👋
 
 <!--
 **Janmejay1307/Janmejay1307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
